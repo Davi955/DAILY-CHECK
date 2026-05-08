@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Tarefas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Daily Check</h1>
+
+<div>
+<a href="index.html">Home</a>
+<a href="temperatura.html">Temperatura</a>
+<a href="tarefas.html">Tarefas</a>
+</div>
+
+<button onclick="modal.classList.remove('oculto')">
+Nova Tarefa
+</button>
+
+</header>
+
+<main id="lista"></main>
+
+<!-- MODAL -->
+<div id="modal" class="modal oculto">
+
+<div class="janela">
+
+<h2>Nova Tarefa</h2>
+
+<input type="text" id="nome" placeholder="Nome">
+
+<label>Data de início</label>
+<input type="date" id="inicio">
+
+<label>Data de término</label>
+<input type="date" id="fim">
+
+<input type="text" id="imagem" placeholder="URL da imagem">
+
+<textarea id="descricao" placeholder="Descrição"></textarea>
+
+<div class="botoes">
+<button onclick="modal.classList.add('oculto')">Cancelar</button>
+<button onclick="salvarTarefa()">Salvar</button>
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
